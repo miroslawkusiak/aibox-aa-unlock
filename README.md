@@ -154,8 +154,29 @@ analysis tools are in [docs/tools/](docs/tools/).
 
 ## Safety & legal
 
-- This changes the **mode setting of a device you own**, to use Android Auto —
-  a standard the box already supports. It does not touch or replace firmware.
+- **Your own device, nobody else's.** Everything here is meant to run against a
+  dongle **you own and physically possess**, over its own local Wi-Fi AP. There
+  is no remote target, no third-party system, and no access to anyone else's
+  data. You are reconfiguring your own hardware — flipping a mode flag
+  (`persist.suding.connect.type`) the firmware already supports — not breaking
+  into a system that isn't yours.
+- **Purpose: interoperability and education.** The goal is to make the box speak
+  **Android Auto**, an open standard it was built to support, with your own
+  phone. This is interoperability research and documentation, in the spirit of
+  the EU Software Directive (2009/24/EC) reverse-engineering-for-interoperability
+  provisions. It is **not** a tool for circumventing access controls on
+  copyrighted content, bypassing DRM, or attacking devices or systems you do not
+  own — and must not be used that way.
+- **Responsible disclosure of the `downfile.cgi` path traversal.** The fix
+  relies on a genuine path-traversal bug in the dongle's OTA-upload CGI. These
+  boxes are anonymous, white-label AliExpress devices from an unnamed OEM: there
+  is no vendor security contact, no advisory channel, no published firmware
+  source, and no realistic way to reach whoever maintains the `beisaileC`
+  build. Disclosure here is therefore the only practical route, and it serves
+  owners of an already-shipped product, not attackers — the bug is only reachable
+  by someone already on the device's own local Wi-Fi, i.e. its owner. If a vendor
+  contact for this firmware family becomes known, a coordinated-disclosure note
+  will be added here.
 - **No warranty.** You run this at your own risk; it may void the device
   warranty. The fix is low-risk by design (a sourced boot script running in a
   subshell can't stop boot), but you accept responsibility.
