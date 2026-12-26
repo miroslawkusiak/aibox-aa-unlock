@@ -168,8 +168,12 @@ analysis tools are in [docs/tools/](docs/tools/).
 
 ## Photos
 
-_(Add photos of the dongle, the car screen, the web panel, etc. in
-[`images/`](images/) and link them here.)_
+| | |
+|---|---|
+| ![Dongle plugged into the car's USB port](images/front.jpg) | ![Car head-unit showing "Please connect Bluetooth aibox-bt-2EFE"](images/carradio.jpg) |
+| **The dongle plugged in.** Blue LED with the CarPlay/AA icon lit. | **Head-unit waiting for pairing.** VW Golf 8 screen, firmware `202508212046C`. |
+| ![Retail packaging — "Wireless Car Adapter"](images/package.jpg) | ![Web panel at 192.168.1.101](images/webpanel.jpg) |
+| **Box label.** A generic "2-in-1" dongle with both CarPlay and Android Auto logos — yet only CarPlay works out of the box. | **Admin panel (192.168.1.101).** Config page showing audio, Wi-Fi, GPS settings and car info (`VW380/0EU_K`). Connect to the dongle's Wi-Fi to reach it. |
 
 ## Credits
 
