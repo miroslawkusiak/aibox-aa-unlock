@@ -1,0 +1,21 @@
+# Never commit manufacturer firmware or binaries (copyright)
+*.swu
+*.img
+*.bin
+fw*/
+rootfs*/
+recovery*
+kernel*
+
+# Archives / log bundles pulled from the device
+*.zip
+*.tar
+*.tar.*
+
+# Python
+__pycache__/
+*.pyc
+
+# OS cruft
+.DS_Store
+Thumbs.db

@@ -1,0 +1,19 @@
+# Shell scripts and the on-device boot files MUST stay LF — the dongle runs
+# busybox/ash and a CR would break them. Markdown/Python LF too.
+*.sh    text eol=lf
+*.md    text eol=lf
+*.py    text eol=lf
+*.gitkeep text eol=lf
+.gitignore  text eol=lf
+.gitattributes text eol=lf
+LICENSE text eol=lf
+
+# PowerShell: CRLF is fine and native on Windows.
+*.ps1   text eol=crlf
+
+# Images are binary.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
