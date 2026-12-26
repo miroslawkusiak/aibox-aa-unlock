@@ -178,5 +178,5 @@ analysis tools are in [docs/tools/](docs/tools/).
 ## Credits
 
 Reverse-engineered and documented from a single unit. Inspired by the
-`nisargjhaveri/WirelessAndroidAutoDongle` community. PRs with results from other
+[nisargjhaveri/WirelessAndroidAutoDongle](https://github.com/nisargjhaveri/WirelessAndroidAutoDongle) community. PRs with results from other
 `v851s` variants welcome.
